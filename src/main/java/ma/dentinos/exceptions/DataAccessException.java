@@ -1,1 +1,5 @@
-package ma.dentinos.exceptions; 
+package ma.dentinos.exceptions;
+
+public class DataAccessException extends RuntimeException {
+    public DataAccessException(String message, Throwable cause) { super(message, cause); }
+}

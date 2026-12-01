@@ -1,1 +1,3 @@
-package ma.dentinos.domain.enums; 
+package ma.dentinos.domain.enums;
+
+public enum RoleType { ADMIN, MEDECIN, SECRETAIRE }

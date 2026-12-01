@@ -14,6 +14,7 @@ public class ApplicationContext {
     private ApplicationContext() {
         // Initialisation des Repositories
         this.userRepository = new UserRepositoryJdbc();
+        DemoUserSeeder.seedIfEmpty(userRepository);
 
         // Initialisation des Services
         this.authService = new AuthServiceImpl(userRepository);

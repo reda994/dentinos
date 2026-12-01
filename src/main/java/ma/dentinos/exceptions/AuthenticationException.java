@@ -1,1 +1,5 @@
-package ma.dentinos.exceptions; 
+package ma.dentinos.exceptions;
+
+public class AuthenticationException extends RuntimeException {
+    public AuthenticationException(String message) { super(message); }
+}

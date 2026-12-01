@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="db-forest-configuration">
+    <data version="2">.
+	----------------------------------------
+	1:0:2e29a365-ff78-45b0-bbdb-e13198d91da3
+	2:0:54d0231f-0cec-40b9-9837-565f98e6488a
+		.</data>
+  </component>
   <component name="db-tree-configuration">
     <option name="data" value="----------------------------------------&#10;1:0:2e29a365-ff78-45b0-bbdb-e13198d91da3&#10;2:0:54d0231f-0cec-40b9-9837-565f98e6488a&#10;" />
   </component>
