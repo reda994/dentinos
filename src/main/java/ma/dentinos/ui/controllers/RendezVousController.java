@@ -1,1 +1,3 @@
-package ma.dentinos.ui.controllers; 
+package ma.dentinos.ui.controllers;
+import ma.dentinos.dto.RendezVousDTO; import ma.dentinos.service.api.RendezVousService; import java.time.LocalDate; import java.util.List;
+public class RendezVousController { private final RendezVousService service; public RendezVousController(RendezVousService service){this.service=service;} public RendezVousDTO ajouter(RendezVousDTO d){return service.creer(d);} public RendezVousDTO modifier(RendezVousDTO d){return service.modifier(d);} public void annuler(long id){service.annuler(id);} public RendezVousDTO confirmer(long id){return service.changerStatut(id,"CONFIRME");} public RendezVousDTO changerStatut(long id,String statut){return service.changerStatut(id,statut);} public List<RendezVousDTO> afficher(){return service.lister();} public List<RendezVousDTO> planning(LocalDate a,LocalDate b){return service.planning(a,b);} }
