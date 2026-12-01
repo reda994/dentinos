@@ -1,36 +1,21 @@
 package ma.dentinos.config;
 
-import ma.dentinos.repository.api.UserRepository;
-import ma.dentinos.repository.jdbcMySql.UserRepositoryJdbc;
-import ma.dentinos.service.api.AuthService;
-import ma.dentinos.service.impl.AuthServiceImpl;
+/**
+ * Point d'accès central aux composants de l'application.
+ *
+ * <p>Les interfaces et implémentations des repositories et services étant
+ * absentes du projet, ce contexte ne peut pas les instancier pour le moment.
+ * Il reste disponible comme singleton sans créer de références vers ces
+ * classes manquantes.</p>
+ */
+public final class ApplicationContext {
 
-public class ApplicationContext {
-    private static ApplicationContext instance;
-
-    private final UserRepository userRepository;
-    private final AuthService authService;
+    private static final ApplicationContext INSTANCE = new ApplicationContext();
 
     private ApplicationContext() {
-        // Initialisation des Repositories
-        this.userRepository = new UserRepositoryJdbc();
-
-        // Initialisation des Services
-        this.authService = new AuthServiceImpl(userRepository);
     }
 
     public static ApplicationContext getInstance() {
-        if (instance == null) {
-            instance = new ApplicationContext();
-        }
-        return instance;
-    }
-
-    public AuthService getAuthService() {
-        return authService;
-    }
-
-    public UserRepository getUserRepository() {
-        return userRepository;
+        return INSTANCE;
     }
 }
